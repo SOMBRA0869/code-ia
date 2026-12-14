@@ -449,6 +449,12 @@
       .prod-badge.buy::before{background:var(--lime)}
       .prod-badge.quote::before{background:#ffb265}
       .prod-badge.free::before{background:var(--cyan)}
+      .prod-badge.promo{background:var(--lime);color:var(--lime-ink);border-color:var(--lime);font-weight:700;letter-spacing:.12em}
+      .prod-badge.promo::before{background:var(--lime-ink)}
+      .prod-badges{display:flex;gap:8px;flex-wrap:wrap;position:relative;z-index:2}
+      .prod-price .old-price{display:block;font-family:var(--font-b);font-weight:500;font-size:.88rem;color:var(--mut);letter-spacing:0;margin-bottom:2px}
+      .prod-price .old-price s{opacity:.85}
+      .prod-price .promo-price{color:var(--lime)}
       .prod-body{padding:22px 22px 24px;display:flex;flex-direction:column;flex:1}
       .prod-cat{font-family:var(--font-m);font-size:.68rem;letter-spacing:.16em;text-transform:uppercase;color:var(--lime)}
       .prod-body h3{font-family:var(--font-d);font-weight:700;font-size:1.18rem;letter-spacing:-.02em;margin-top:8px;line-height:1.25}
@@ -1267,7 +1273,7 @@
 
             <!-- Landing page sob medida -->
             <article class="prod" data-filter="buy" data-reveal>
-              <div class="prod-vis pv-web"><span class="prod-badge buy">Compra online</span><span class="glyph">[ WEB ]</span><span class="bignum" aria-hidden="true">12</span></div>
+              <div class="prod-vis pv-web"><div class="prod-badges"><span class="prod-badge buy">Compra online</span><span class="prod-badge promo">PROMOÇÃO até 18/12</span></div><span class="glyph">[ WEB ]</span><span class="bignum" aria-hidden="true">12</span></div>
               <div class="prod-body">
                 <span class="prod-cat">Sites</span>
                 <h3>Landing page profissional sob medida</h3>
@@ -1275,8 +1281,8 @@
                 <ul class="prod-feats"><li>Página de vendas ou apresentação de produto</li><li>Identidade visual personalizada</li><li>Estrutura de oferta e chamada para ação</li></ul>
                 <p class="prod-terms">Valor base pago online; valores acima do mínimo são cobrados individualmente. Domínio, hospedagem, integrações e manutenção especificados no orçamento. Serviço distinto do Site comercial com catálogo e agendamentos.</p>
                 <div class="prod-foot">
-                  <div class="prod-price">A partir de R$ 899,00 <small>/ projeto</small></div>
-                  <p class="prod-delivery">Pagamento online do valor base · escopo final definido em proposta</p>
+                  <div class="prod-price"><span class="old-price">De <s>R$ 899,00</s> por</span><span class="promo-price">A partir de R$ 500,00</span> <small>/ projeto</small></div>
+                  <p class="prod-delivery">Promoção até 18/12 · Pagamento online do valor base · escopo final definido em proposta</p>
                   <div class="prod-ctas"><a class="btn btn-lime" href="https://www.asaas.com/c/wkkmxyj7ld7oqpo1" target="_blank" rel="noopener">Comprar agora</a></div>
                 </div>
               </div>
