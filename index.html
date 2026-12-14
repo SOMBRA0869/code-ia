@@ -122,6 +122,36 @@
       .wrap{max-width:1240px;margin:0 auto;padding:0 24px}
       section{position:relative}
 
+      /* ---------- promo banner ---------- */
+      .promo{
+        display:flex;align-items:center;gap:18px 26px;flex-wrap:wrap;
+        background:linear-gradient(120deg,rgba(201,247,58,.16),rgba(201,247,58,.05) 55%,rgba(124,108,255,.10));
+        border:1px solid rgba(201,247,58,.55);border-radius:20px;
+        padding:20px 24px;margin-bottom:34px;position:relative;overflow:hidden;
+      }
+      .promo::before{
+        content:"";position:absolute;inset:0;pointer-events:none;
+        background:linear-gradient(115deg,transparent 42%,rgba(201,247,58,.14) 50%,transparent 58%);
+        transform:translateX(-130%);animation:sheen 6s ease-in-out infinite;
+      }
+      .promo-badge{
+        flex:none;font-family:var(--font-m);font-weight:600;font-size:.78rem;letter-spacing:.18em;
+        background:var(--lime);color:var(--lime-ink);border-radius:999px;padding:8px 15px;
+        display:inline-flex;align-items:center;gap:8px;
+      }
+      .promo-badge .pulse{width:8px;height:8px;border-radius:50%;background:var(--lime-ink);animation:pulse 2s infinite}
+      .promo-txt{flex:1 1 340px;font-size:1.06rem;line-height:1.45}
+      .promo-txt strong{font-family:var(--font-d);font-weight:700}
+      .promo-txt .new{color:var(--lime);font-family:var(--font-d);font-weight:800;font-size:1.22rem;white-space:nowrap}
+      .promo-txt .old{color:var(--mut);white-space:nowrap}
+      .promo-txt .deadline{color:var(--txt);font-weight:600;white-space:nowrap}
+      .promo-ctas{display:flex;gap:10px;flex-wrap:wrap;position:relative;z-index:1}
+      @media (max-width:640px){
+        .promo{padding:18px 18px}
+        .promo-ctas{width:100%}
+        .promo-ctas .btn{flex:1}
+      }
+
       /* ---------- hero ---------- */
       .hero{padding:158px 0 40px;overflow:hidden}
       .hero-tag{
@@ -676,6 +706,14 @@
       <!-- ============ HERO ============ -->
       <section class="hero">
         <div class="wrap">
+          <div class="promo" role="region" aria-label="Promoção atual">
+            <span class="promo-badge"><span class="pulse" aria-hidden="true"></span>Promoção</span>
+            <p class="promo-txt"><strong>Landing page profissional</strong> a partir de <span class="new">R$ 500</span> <span class="old">(de <s>R$ 899</s>)</span> — <span class="deadline">só até sexta, 18/12</span></p>
+            <div class="promo-ctas">
+              <a class="btn btn-lime btn-sm" href="#catalogo">Ver no catálogo</a>
+              <a class="btn btn-ghost btn-sm" href="https://wa.me/5569992710191?text=Ol%C3%A1!%20Quero%20aproveitar%20a%20promo%C3%A7%C3%A3o%20da%20landing%20page%20profissional%20por%20R%24%20500%20da%20Code.ia." target="_blank" rel="noopener">Chamar no WhatsApp</a>
+            </div>
+          </div>
           <span class="hero-tag" data-hero><span class="pulse" aria-hidden="true"></span> Estúdio de software · Porto Velho — RO · todo o Brasil</span>
           <h1 aria-label="Seu próximo cliente chega por uma tela. Que ela seja inesquecível.">
             <span class="w"><i>Seu</i></span> <span class="w"><i>próximo</i></span> <span class="w"><i>cliente</i></span><br />
